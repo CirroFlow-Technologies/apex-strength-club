@@ -1,5 +1,5 @@
 /*
-  Shared markup for every page — injected at load into placeholder divs.
+  Shared markup for every page - injected at load into placeholder divs.
   Edit NAV/FOOTER/etc. here only; never copy this markup into a page directly.
 
   Wire-up per page:
@@ -16,21 +16,21 @@
 
 const CIRROFLOW_URL = "https://www.cirroflowtech.com/";
 
-// Membership signup links (GymInsight) — Founding 50 is sold out; these are the
+// Membership signup links (GymInsight) - Founding 50 is sold out; these are the
 // current tiers, each with its own checkout link. Single source of truth, used
 // only on memberships.html; every other page's generic CTA routes to that page.
 const SIGNUP_STANDARD_URL = "https://guru.gyminsight.com/join/woMivneUurTjLHj?optionId=e2c66595-0b4f-4cc5-a1ac-bde73cf1e7e6"; // $69.99/mo
-const SIGNUP_FIRST_RESPONDER_URL = "https://guru.gyminsight.com/join/woMivneUurTjLHj?optionId=1bc8f5aa-43d8-453d-af09-84e054739f94"; // $64.99/mo — first responders & military
+const SIGNUP_FIRST_RESPONDER_URL = "https://guru.gyminsight.com/join/woMivneUurTjLHj?optionId=1bc8f5aa-43d8-453d-af09-84e054739f94"; // $64.99/mo - first responders & military
 const SIGNUP_ANNUAL_URL = "https://guru.gyminsight.com/join/woMivneUurTjLHj?optionId=bb202368-a62c-4740-a666-0496cc5177de"; // $775.99/yr paid in full
 
 // CONFIRM before launch: phone number is not yet public.
 const APEX_EMAIL = "apexstrengthclub00@gmail.com";
 const APEX_ADDRESS_LINE1 = "4345 Liberty Avenue";
 const APEX_ADDRESS_LINE2 = "Vermilion, OH 44089";
-// Found via public search (Facebook page name/location match) — confirm ownership before publishing.
+// Found via public search (Facebook page name/location match) - confirm ownership before publishing.
 const APEX_FACEBOOK_URL = "https://www.facebook.com/p/Apex-strength-Club-61581613797288/";
 
-// Verified Google Business Profile embed for Apex Strength Club — single source of truth,
+// Verified Google Business Profile embed for Apex Strength Club - single source of truth,
 // used both on the Contact page and in the footer.
 const MAPS_EMBED_SRC = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2991.6827904318397!2d-82.3428465242122!3d41.424404071295235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883a73481b6f919f%3A0x3360d91473c4191!2sApex%20Strength%20Club!5e0!3m2!1sen!2sus!4v1783009144590!5m2!1sen!2sus";
 
@@ -120,7 +120,7 @@ const FOOTER = `
       <div class="footer-col">
         <h4>Hours &amp; Access</h4>
         <p>24/7 app-based member access</p>
-        <p>Under construction &mdash; opening date to be announced</p>
+        <p>Under construction. Opening date to be announced</p>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
       </div>

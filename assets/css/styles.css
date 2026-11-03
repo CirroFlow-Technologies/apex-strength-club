@@ -1,6 +1,6 @@
 /* ============================================================
-   APEX STRENGTH CLUB — design tokens + site styles
-   Palette/type per client brief. No hardcoded colors below —
+   APEX STRENGTH CLUB - design tokens + site styles
+   Palette/type per client brief. No hardcoded colors below -
    everything reaches for the tokens in :root.
    ============================================================ */
 
@@ -112,7 +112,7 @@ strong { color: var(--text); }
 .text-gold { color: var(--accent); }
 .text-muted { color: var(--muted); }
 
-/* Understated secondary/exploratory link — reserve solid buttons for the one
+/* Understated secondary/exploratory link - reserve solid buttons for the one
    primary action per section, this for "learn more"-weight links. */
 .link-minimal {
   display: inline-flex;
@@ -146,7 +146,7 @@ strong { color: var(--text); }
   margin: 0;
 }
 
-/* Peak motif divider — nods to the logo's mountain mark without repeating it literally */
+/* Peak motif divider - nods to the logo's mountain mark without repeating it literally */
 .peak-divider {
   display: flex;
   justify-content: center;
@@ -331,7 +331,7 @@ strong { color: var(--text); }
   width: 100%; height: 100%;
   object-fit: cover;
   z-index: 0;
-  pointer-events: none; /* purely decorative background video — never intercept taps or show as "interactive" */
+  pointer-events: none; /* purely decorative background video - never intercept taps or show as "interactive" */
 }
 /* Belt-and-suspenders: some mobile browsers overlay a native play button on
    any <video>, autoplaying or not. These are background decoration, not a
@@ -494,7 +494,7 @@ strong { color: var(--text); }
   transition: transform 0.35s cubic-bezier(0.16, 0.8, 0.24, 1),
               opacity 0.35s ease, border-color 0.25s ease, box-shadow 0.35s ease;
 }
-/* Hovering one card grows it and gently recedes its siblings — a focus effect,
+/* Hovering one card grows it and gently recedes its siblings - a focus effect,
    not just a flat hover state. */
 .pricing-grid:hover .pricing-card { transform: scale(0.96); opacity: 0.7; }
 .pricing-grid .pricing-card:hover {
@@ -634,7 +634,7 @@ button.gallery-item {
   font-size: 0.82rem; color: var(--text);
 }
 
-/* Facebook reel embed — vertical 9:16, capped so it doesn't dominate the section. */
+/* Facebook reel embed - vertical 9:16, capped so it doesn't dominate the section. */
 .reel-embed {
   max-width: 320px;
   margin: 0 auto;
@@ -645,6 +645,17 @@ button.gallery-item {
   background: var(--surface);
 }
 .reel-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+.video-embed {
+  max-width: 960px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border);
+  border-radius: var(--rl);
+  overflow: hidden;
+  background: var(--surface);
+}
+.video-embed video { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .lightbox {
   position: fixed; inset: 0; z-index: 1000;
@@ -865,7 +876,7 @@ textarea.ff { resize: vertical; min-height: 110px; }
 }
 
 /* ============================================================
-   Responsive — 1024 / 768 / 480 breakpoints, used consistently
+   Responsive - 1024 / 768 / 480 breakpoints, used consistently
    ============================================================ */
 @media (max-width: 1024px) {
   .section { padding: 72px 0; }
@@ -906,7 +917,7 @@ textarea.ff { resize: vertical; min-height: 110px; }
     padding: 14px 0; border-bottom: 1px solid var(--border);
   }
   .nav-dropdown-menu {
-    /* Plain display toggle on mobile — animating max-height here fights the
+    /* Plain display toggle on mobile - animating max-height here fights the
        outer nav-links flex column's own max-height transition and under-reports
        the container's height, clipping these links out of view. */
     display: none;
@@ -951,7 +962,7 @@ textarea.ff { resize: vertical; min-height: 110px; }
 }
 
 /* ============================================================
-   Scroll-reveal — elements pop in from the sides as they enter
+   Scroll-reveal - elements pop in from the sides as they enter
    the viewport (see initScrollReveal in script.js). Purely a
    presentation layer: markup/content is unaffected either way.
    ============================================================ */
@@ -974,7 +985,7 @@ textarea.ff { resize: vertical; min-height: 110px; }
 [data-reveal-delay="6"] { transition-delay: 0.48s; }
 
 @media (max-width: 768px) {
-  /* Shorter throw on mobile — narrower viewports make a 64px slide feel closer to a shove. */
+  /* Shorter throw on mobile - narrower viewports make a 64px slide feel closer to a shove. */
   [data-reveal="left"] { transform: translateX(-32px); }
   [data-reveal="right"] { transform: translateX(32px); }
 }

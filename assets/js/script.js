@@ -171,7 +171,7 @@ function initVideoGuard() {
 
     // A single play() call at DOMContentLoaded often fires before the video
     // has buffered anything on a real mobile connection (vs. instant on a
-    // local dev server) — the rejected promise gets swallowed and the video
+    // local dev server) - the rejected promise gets swallowed and the video
     // just sits there, which is what makes mobile browsers surface a native
     // play button. Retry as more data becomes available, and once more on
     // the first tap/scroll as a last resort so it never gets stuck paused.

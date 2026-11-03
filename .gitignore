@@ -1,7 +1,8 @@
 .DS_Store
 
-# Raw source renderings/videos — optimized/web versions in assets/*/web|optimized are what the site serves
+# Raw source renderings/videos - optimized/web versions in assets/*/web|optimized are what the site serves
 assets/videos/*.mp4
+assets/videos/*.mov
 assets/images/Gym Interior*.png
 assets/images/bathroom interior image.png
 assets/images/Build Update *.jpg
