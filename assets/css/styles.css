@@ -552,6 +552,62 @@ p + .btn { margin-top: 12px; }
   .pricing-grid .pricing-card:hover { transform: scale(1); }
 }
 
+/* ---------- Join page: plans first, no hero ---------- */
+.join-top { padding: calc(var(--nav-h) + 40px) 0 64px; scroll-margin-top: 0; }
+.join-head { text-align: center; margin-bottom: 40px; }
+.join-head h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: 10px; }
+.join-head p { margin: 0; color: var(--text); }
+.join-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+.join-card {
+  position: relative;
+  display: flex; flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border-s);
+  border-radius: var(--rxl);
+  padding: 36px 28px 28px;
+  text-align: center;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.join-card:hover, .join-card.is-featured { border-color: var(--accent); }
+.join-card.is-featured { box-shadow: var(--shadow-glow); }
+.join-card h2 { font-size: 1.1rem; margin: 0; }
+.join-price { font-family: var(--fd); font-size: clamp(2.6rem, 4.4vw, 3.4rem); color: var(--accent); line-height: 1; margin: 16px 0 12px; }
+.join-price span { font-size: 1rem; color: var(--muted); }
+.join-note { font-size: 0.9rem; margin: 0 0 24px; }
+.join-card .btn { width: 100%; margin-top: auto; }
+.join-includes { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 32px; margin-top: 36px; }
+.join-includes h2 { font-size: 0.95rem; margin: 0; color: var(--accent); }
+.join-includes .offer-list { flex-flow: row wrap; justify-content: center; gap: 10px 28px; margin: 0; }
+.join-daypass { text-align: center; margin: 28px 0 0; }
+.join-close { text-align: center; }
+.join-close .btn { margin-top: 12px; }
+
+@media (max-width: 768px) {
+  body[data-page="join"] { padding-bottom: 0; } /* no sticky bar on this page */
+  .join-top { padding: calc(var(--nav-h) + 8px) 0 44px; }
+  .join-head { margin-bottom: 24px; }
+  .join-head p { font-size: 0.9rem; }
+  .join-grid { grid-template-columns: 1fr; gap: 18px; max-width: 520px; margin: 0 auto; }
+  /* name and price on the left, button on the right, so all plans fit one screen */
+  .join-card {
+    display: grid; grid-template-columns: 1fr auto; column-gap: 14px; align-items: center;
+    padding: 20px 18px; text-align: left; border-radius: var(--rl);
+  }
+  .join-card h2 { grid-column: 1 / -1; font-size: 0.95rem; }
+  .join-price { grid-column: 1; font-size: 2.1rem; margin: 8px 0 6px; }
+  .join-price span { font-size: 0.85rem; }
+  .join-note { grid-column: 1; font-size: 0.8rem; line-height: 1.4; margin: 0; }
+  .join-card .btn { grid-column: 2; grid-row: 2 / 4; width: auto; margin: 0; padding: 16px 20px; font-size: 0.8rem; }
+  .join-card .pricing-card-badge { left: auto; right: 16px; top: -12px; transform: none; }
+  .join-includes { flex-direction: column; margin-top: 30px; }
+  .join-includes .offer-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+}
+@media (max-width: 350px) {
+  .join-card { padding: 18px 14px; column-gap: 8px; }
+  .join-price { font-size: 1.8rem; }
+  .join-card .btn { padding: 16px 12px; letter-spacing: 0.08em; }
+}
+
 /* ---------- Amenities / feature grid ---------- */
 .grid {
   display: grid;

@@ -17,7 +17,8 @@ const CIRROFLOW_URL = "https://www.cirroflowtech.com/";
 
 // Membership signup links (GymInsight) - Founding 50 is sold out; these are the
 // current tiers, each with its own checkout link. Single source of truth, used
-// only on memberships.html; every other page's generic CTA routes to that page.
+// on memberships.html and join.html (keep prices and links the same on both).
+// Every "View Memberships" button goes to join.html, the short sign-up page.
 const SIGNUP_STANDARD_URL = "https://guru.gyminsight.com/join/woMivneUurTjLHj?optionId=e2c66595-0b4f-4cc5-a1ac-bde73cf1e7e6"; // $69.99/mo
 const SIGNUP_FIRST_RESPONDER_URL = "https://guru.gyminsight.com/join/woMivneUurTjLHj?optionId=1bc8f5aa-43d8-453d-af09-84e054739f94"; // $64.99/mo - first responders & military
 const SIGNUP_ANNUAL_URL = "https://guru.gyminsight.com/join/woMivneUurTjLHj?optionId=bb202368-a62c-4740-a666-0496cc5177de"; // $775.99/yr paid in full
@@ -81,7 +82,7 @@ function NAV(active) {
     </li>
   </ul>
   <div class="nav-actions">
-    <a href="memberships.html" class="btn btn-primary btn-sm nav-cta desktop-only">View Memberships</a>
+    ${active === "join" ? "" : `<a href="join.html" class="btn btn-primary btn-sm nav-cta desktop-only">View Memberships</a>`}
   </div>
 </nav>
 `;
@@ -141,7 +142,7 @@ const FOOTER = `
 
 const MOBILE_STICKY_CTA = `
 <div class="mobile-sticky-cta">
-  <a href="memberships.html" class="msc-claim">View Memberships</a>
+  <a href="join.html" class="msc-claim">View Memberships</a>
   <a href="contact.html" class="msc-secondary" aria-label="Contact Apex">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
   </a>
