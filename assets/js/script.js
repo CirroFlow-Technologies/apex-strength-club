@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initFaq();
   initLightbox();
   initVideoGuard();
+  initHeroScroll();
   initScrollReveal();
 });
 
@@ -156,6 +157,46 @@ function initLightbox() {
       closeBtn?.focus();
     }
   });
+}
+
+/* Home hero: scrolling swaps Elevate / Dominate / Repeat while the video stays pinned. */
+function initHeroScroll() {
+  const wrap = document.getElementById("hero-scroll");
+  if (!wrap || !wrap.classList.contains("is-live")) return;
+  const steps = [...wrap.querySelectorAll(".hero-step")].map((el) => ({
+    word: el.querySelector(".hero-word"),
+    text: el.querySelector("p"),
+  }));
+  const bars = [...wrap.querySelectorAll(".hero-progress i")];
+  const clamp = (n) => Math.max(0, Math.min(1, n));
+  const ease = (n) => n * n * (3 - 2 * n);
+  let queued = false;
+
+  const draw = () => {
+    queued = false;
+    const travel = wrap.offsetHeight - window.innerHeight;
+    const pos = clamp(-wrap.getBoundingClientRect().top / travel) * steps.length;
+
+    steps.forEach(({ word, text }, i) => {
+      const t = pos - i; // 0 to 1 while this word owns the screen
+      const first = i === 0, last = i === steps.length - 1;
+      // Word arrives, then its line of text, then both leave together.
+      const wordIn = first ? 1 : ease(clamp((t + 0.08) / 0.24));
+      const textIn = first ? 1 : ease(clamp((t - 0.06) / 0.22));
+      const out = last ? 0 : ease(clamp((t - 0.8) / 0.18));
+      word.style.opacity = wordIn * (1 - out);
+      word.style.transform = `translateY(${(1 - wordIn) * 60 - out * 60}px) scale(${0.9 + wordIn * 0.1 + out * 0.06})`;
+      text.style.opacity = textIn * (1 - out);
+      text.style.transform = `translateY(${(1 - textIn) * 30 - out * 40}px)`;
+      bars[i]?.style.setProperty("--p", clamp(t));
+    });
+  };
+  const queue = () => {
+    if (!queued) { queued = true; requestAnimationFrame(draw); }
+  };
+  draw();
+  window.addEventListener("scroll", queue, { passive: true });
+  window.addEventListener("resize", queue);
 }
 
 /* Hero/background videos: respect reduced-motion and data-saver, otherwise autoplay muted+looped. */

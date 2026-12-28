@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=24">
+<link rel="stylesheet" href="assets/css/styles.css?v=25">
 
 <script type="application/ld+json">
 {
@@ -57,17 +57,36 @@
 
 <main id="main-content">
 
-  <!-- HERO -->
-  <section class="hero">
-    <video class="hero-media" data-bg-video autoplay muted loop playsinline preload="auto" poster="assets/images/posters/apex-gym-hero.jpg">
-      <source src="assets/videos/optimized/apex-gym-hero.mp4" type="video/mp4">
-    </video>
-    <div class="container hero-content">
-      <span class="hero-badge">Vermilion, Ohio</span>
-      <h1>Elevate.<br>Dominate.<br>Repeat.</h1>
-      <p class="lead" style="max-width:340px; font-size:1rem;">Premium 24/7 strength training. Family-owned. Now under construction, with an estimated opening of Spring 2027.</p>
-    </div>
-  </section>
+  <!-- HERO: the video stays pinned while each word takes over the screen (initHeroScroll in script.js).
+       With reduced motion or an old browser it falls back to a normal hero with the words stacked. -->
+  <div class="hero-scroll" id="hero-scroll">
+    <section class="hero hero-stage">
+      <video class="hero-media" data-bg-video autoplay muted loop playsinline preload="auto" poster="assets/images/posters/apex-gym-hero.jpg">
+        <source src="assets/videos/optimized/apex-gym-hero.mp4" type="video/mp4">
+      </video>
+      <h1 class="visually-hidden">Apex Strength Club. Elevate. Dominate. Repeat.</h1>
+      <div class="hero-steps">
+        <div class="hero-step">
+          <span class="hero-word" aria-hidden="true">Elevate</span>
+          <p>Premium 24/7 strength training in Vermilion, Ohio. Family-owned. Estimated opening: Spring 2027.</p>
+        </div>
+        <div class="hero-step">
+          <span class="hero-word" aria-hidden="true">Dominate</span>
+          <p>Full power racks, a dedicated free-weight area, and a posing room built for physique athletes.</p>
+        </div>
+        <div class="hero-step">
+          <span class="hero-word" aria-hidden="true">Repeat</span>
+          <p>24/7 app-based access. Train before work, after work, or late at night.</p>
+        </div>
+      </div>
+      <div class="hero-progress" aria-hidden="true"><i></i><i></i><i></i></div>
+    </section>
+  </div>
+  <script>
+    /* Set before first paint so the page height doesn't jump. */
+    if (window.CSS && CSS.supports("overflow", "clip") && !matchMedia("(prefers-reduced-motion: reduce)").matches)
+      document.getElementById("hero-scroll").classList.add("is-live");
+  </script>
 
   <!-- MEMBERSHIP CTA -->
   <section class="section section-alt bg-peaks bg-mid" style="text-align:center;">
@@ -156,6 +175,6 @@
   document.getElementById('footer-ph').innerHTML = FOOTER;
   document.getElementById('sticky-cta-ph').innerHTML = MOBILE_STICKY_CTA;
 </script>
-<script src="assets/js/script.js?v=8"></script>
+<script src="assets/js/script.js?v=9"></script>
 </body>
 </html>
