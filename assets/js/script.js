@@ -23,8 +23,16 @@ function initScrollReveal() {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-revealed");
-          observer.unobserve(entry.target);
+          const el = entry.target;
+          el.classList.add("is-revealed");
+          observer.unobserve(el);
+          // Once the entrance is done, drop the reveal hooks. They outrank each
+          // component's own transform/transition, which blocked hover effects.
+          setTimeout(() => {
+            el.removeAttribute("data-reveal");
+            el.removeAttribute("data-reveal-delay");
+            el.classList.remove("is-revealed");
+          }, 1400);
         }
       });
     },
