@@ -880,7 +880,7 @@ button.gallery-item {
   transition: max-height 0.3s ease;
 }
 .faq-answer-inner { padding: 0 4px 26px; max-width: 680px; }
-.faq-item.is-open .faq-answer { max-height: 240px; }
+.faq-item.is-open .faq-answer { max-height: 480px; }
 
 /* ---------- Forms ---------- */
 .form { display: flex; flex-direction: column; gap: 16px; max-width: 520px; }
