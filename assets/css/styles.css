@@ -47,7 +47,6 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden; /* scroll-reveal transforms shouldn't introduce a horizontal scrollbar */
-  overflow-x: clip; /* same, but 'hidden' here would stop position: sticky working (home hero) */
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
@@ -370,57 +369,6 @@ p + .btn { margin-top: 12px; }
   width: 100%;
   padding: 180px 32px 80px; /* sides match .container so hero copy lines up with the page */
 }
-/* ---------- Home hero: pinned video, one word at a time ---------- */
-.hero-steps { position: relative; z-index: 2; width: 100%; padding: 130px 32px 80px; }
-.hero-word {
-  display: block; font-family: var(--fd); font-weight: 700; text-transform: uppercase;
-  font-size: clamp(3rem, 9vw, 6rem); line-height: 1; letter-spacing: 0.01em; color: var(--text);
-}
-.hero-step p { max-width: 520px; margin: 10px 0 26px; color: var(--text); }
-.hero-progress { display: none; }
-
-.hero-scroll.is-live { height: 320vh; height: 320svh; } /* extra height = how long the words take to scroll through */
-.is-live .hero-stage { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 0; }
-.is-live .hero-stage::after {
-  background: linear-gradient(to top, rgba(5,5,5,0.88) 0%, rgba(5,5,5,0.55) 45%, rgba(5,5,5,0.25) 70%, rgba(5,5,5,0.6) 100%);
-}
-/* zoom from the floor up: lifts the wall sign above the words */
-.is-live .hero-media { transform: scale(1.14); transform-origin: 50% 100%; }
-.is-live .hero-steps { position: absolute; inset: 0; padding: 0; }
-.is-live .hero-step {
-  /* top edge is fixed so every word lands in the same place, just under the wall sign */
-  position: absolute; left: 0; right: 0; top: 45%;
-  padding: 0 22px; text-align: center;
-}
-.is-live .hero-word {
-  font-size: min(17vw, 34vh); line-height: 1.05;
-  text-shadow: 0 4px 40px rgba(5,5,5,0.6);
-  will-change: transform, opacity;
-}
-.is-live .hero-step p {
-  max-width: 560px; margin: 14px auto 0; font-size: 1.15rem;
-  text-shadow: 0 1px 12px rgba(5,5,5,0.9);
-  text-wrap: balance; will-change: transform, opacity;
-}
-/* before the script takes over, show only the first word */
-.is-live .hero-step + .hero-step .hero-word, .is-live .hero-step + .hero-step p { opacity: 0; }
-.is-live .hero-progress {
-  display: flex; gap: 8px; position: absolute; z-index: 2; left: 50%; bottom: 34px; transform: translateX(-50%);
-}
-.hero-progress i { width: 44px; height: 3px; border-radius: 3px; background: linear-gradient(var(--accent), var(--accent)) left / calc(var(--p, 0) * 100%) 100% no-repeat, rgba(245,242,234,0.25); }
-
-@media (max-width: 768px) {
-  .hero-steps { padding: 120px 22px 100px; }
-  .is-live .hero-step { top: 49%; }
-  .is-live .hero-word { font-size: 21vw; }
-  .is-live .hero-step p { font-size: 1.05rem; margin-top: 8px; max-width: 340px; }
-  .is-live .hero-progress { bottom: 98px; } /* clears the sticky bar */
-}
-@media (max-height: 480px) {
-  .is-live .hero-step { top: 34%; }
-  .is-live .hero-progress { bottom: 14px; }
-}
-
 .hero-badge {
   display: inline-flex;
   align-items: center;
@@ -880,7 +828,7 @@ button.gallery-item {
   transition: max-height 0.3s ease;
 }
 .faq-answer-inner { padding: 0 4px 26px; max-width: 680px; }
-.faq-item.is-open .faq-answer { max-height: 480px; }
+.faq-item.is-open .faq-answer { max-height: 240px; }
 
 /* ---------- Forms ---------- */
 .form { display: flex; flex-direction: column; gap: 16px; max-width: 520px; }
