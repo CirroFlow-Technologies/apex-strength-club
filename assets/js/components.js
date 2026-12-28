@@ -10,7 +10,6 @@
       document.getElementById('nav-ph').innerHTML = NAV(document.body.dataset.page);
       document.getElementById('footer-ph').innerHTML = FOOTER;
       document.getElementById('sticky-cta-ph').innerHTML = MOBILE_STICKY_CTA;
-      document.getElementById('year').textContent = new Date().getFullYear();
     </script>
 */
 
@@ -120,13 +119,13 @@ const FOOTER = `
       <div class="footer-col">
         <h4>Hours &amp; Access</h4>
         <p>24/7 app-based member access</p>
-        <p>Under construction. Opening date to be announced</p>
+        <p>Under construction. Estimated opening: Spring 2027</p>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span id="year"></span> Apex Strength Club. All rights reserved.</p>
+      <p>&copy; <span id="year">${new Date().getFullYear()}</span> Apex Strength Club. All rights reserved.</p>
       <p class="footer-credit">
         <a href="${CIRROFLOW_URL}" target="_blank" rel="noopener noreferrer">Website by CirroFlow Technologies, LLC</a>
       </p>
