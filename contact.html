@@ -19,10 +19,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=26">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-400-600-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/oswald-500-700-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css?v=27">
 
 <script type="application/ld+json">
 {
@@ -83,7 +82,7 @@
 <main id="main-content">
 
   <section class="page-hero" style="min-height:42vh;">
-    <img class="page-hero-media" src="assets/images/web/building-visualization.jpg" alt="Aerial rendering of the Apex Strength Club building on Liberty Avenue in Vermilion, Ohio" loading="eager">
+    <img class="page-hero-media" src="assets/images/web/building-visualization.webp" srcset="assets/images/web/building-visualization-480.webp 480w, assets/images/web/building-visualization-960.webp 960w, assets/images/web/building-visualization.webp 1672w" sizes="max(100vw, 100vh)" width="1672" height="941" fetchpriority="high" alt="Aerial rendering of the Apex Strength Club building on Liberty Avenue in Vermilion, Ohio" loading="eager">
     <div class="container page-hero-content">
       <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
       <h1>Get In Touch</h1>
@@ -174,13 +173,13 @@
 <div id="footer-ph"></div>
 <div id="sticky-cta-ph"></div>
 
-<script src="assets/js/components.js?v=11"></script>
+<script src="assets/js/components.js?v=12"></script>
 <script>
   document.getElementById('nav-ph').innerHTML = NAV(document.body.dataset.page);
   document.getElementById('footer-ph').innerHTML = FOOTER;
   document.getElementById('sticky-cta-ph').innerHTML = MOBILE_STICKY_CTA;
   document.getElementById('map-ph').innerHTML = MAP_SECTION;
 </script>
-<script src="assets/js/script.js?v=8"></script>
+<script src="assets/js/script.js?v=9"></script>
 </body>
 </html>

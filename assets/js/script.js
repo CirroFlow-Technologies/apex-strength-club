@@ -7,7 +7,33 @@ document.addEventListener("DOMContentLoaded", () => {
   initLightbox();
   initVideoGuard();
   initScrollReveal();
+  initLazyFrames();
 });
+
+/* Footer map: loading="lazy" still fetches ~400 KB of Google Maps code from
+   thousands of pixels away, so wait until the visitor is actually near it. */
+function initLazyFrames() {
+  const frames = document.querySelectorAll("iframe[data-lazy-src]");
+  const load = (frame) => {
+    frame.src = frame.dataset.lazySrc;
+    frame.removeAttribute("data-lazy-src");
+  };
+  if (!("IntersectionObserver" in window)) {
+    frames.forEach(load);
+    return;
+  }
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        load(entry.target);
+      });
+    },
+    { rootMargin: "400px 0px" }
+  );
+  frames.forEach((frame) => observer.observe(frame));
+}
 
 /* Pop elements in from the sides (or up) as they scroll into view. */
 function initScrollReveal() {

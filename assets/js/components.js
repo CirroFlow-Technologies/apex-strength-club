@@ -66,7 +66,7 @@ function NAV(active) {
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <nav class="site-nav" id="site-nav">
   <a href="index.html" class="nav-logo">
-    <img src="assets/images/favicon/logo-nav.png" alt="Apex Strength Club logo" width="46" height="46">
+    <img src="assets/images/favicon/logo-nav-92.webp" srcset="assets/images/favicon/logo-nav-92.webp 2x, assets/images/favicon/logo-nav-138.webp 3x" alt="Apex Strength Club logo" width="46" height="46">
     <span class="nav-logo-text">Apex<span>Strength Club</span></span>
   </a>
   <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
@@ -94,7 +94,7 @@ const FOOTER = `
     <div class="footer-grid">
       <div class="footer-col footer-brand">
         <div class="footer-map">
-          <iframe src="${MAPS_EMBED_SRC}" width="100%" height="180" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Apex Strength Club location map"></iframe>
+          <iframe data-lazy-src="${MAPS_EMBED_SRC}" width="100%" height="180" style="border:0;" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="Apex Strength Club location map"></iframe>
         </div>
         <p>Premium 24/7 strength training, recovery, and bodybuilding culture coming to Vermilion, Ohio. Family-owned, built for the committed.</p>
         <div class="footer-social">
@@ -104,13 +104,13 @@ const FOOTER = `
         </div>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
+        <h2 class="footer-heading">Contact</h2>
         <address style="font-style:normal;">${APEX_ADDRESS_LINE1}<br>${APEX_ADDRESS_LINE2}</address>
         <a href="mailto:${APEX_EMAIL}">${APEX_EMAIL}</a>
         <a href="contact.html">Contact &amp; FAQ</a>
       </div>
       <div class="footer-col">
-        <h4>Explore</h4>
+        <h2 class="footer-heading">Explore</h2>
         <a href="memberships.html">Memberships</a>
         <a href="amenities.html">Amenities</a>
         <a href="merchandise.html">Merchandise</a>
@@ -118,7 +118,7 @@ const FOOTER = `
         <a href="updates.html">The Build</a>
       </div>
       <div class="footer-col">
-        <h4>Hours &amp; Access</h4>
+        <h2 class="footer-heading">Hours &amp; Access</h2>
         <p>24/7 app-based member access</p>
         <p>Under construction. Estimated opening: Spring 2027</p>
         <a href="privacy-policy.html">Privacy Policy</a>

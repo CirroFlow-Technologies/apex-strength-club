@@ -19,10 +19,10 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=26">
+<link rel="preload" as="image" type="image/webp" href="assets/images/posters/gym-interior-1.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-400-600-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/oswald-500-700-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css?v=27">
 
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -34,7 +34,8 @@
 <main id="main-content">
 
   <section class="hero">
-    <video class="hero-media" data-bg-video autoplay muted loop playsinline preload="auto" poster="assets/images/posters/gym-interior-1.jpg">
+    <video class="hero-media" data-bg-video autoplay muted loop playsinline preload="auto" poster="assets/images/posters/gym-interior-1.webp">
+      <source src="assets/videos/optimized/gym-interior-1-av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
       <source src="assets/videos/optimized/gym-interior-1.mp4" type="video/mp4">
     </video>
     <div class="container hero-content" style="padding-top:190px;">
@@ -58,7 +59,7 @@
         </ul>
       </div>
       <div class="split-media" data-reveal="right">
-        <img src="assets/images/web/gym-interior-main-2.jpg" alt="Rendering of the Apex Strength Club free weight and dumbbell training area" loading="lazy">
+        <img src="assets/images/web/gym-interior-main-2.webp" srcset="assets/images/web/gym-interior-main-2-480.webp 480w, assets/images/web/gym-interior-main-2-960.webp 960w, assets/images/web/gym-interior-main-2.webp 1536w" sizes="(max-width: 1024px) 100vw, 556px" width="1536" height="1024" alt="Rendering of the Apex Strength Club free weight and dumbbell training area" loading="lazy">
       </div>
     </div>
   </section>
@@ -66,7 +67,7 @@
   <section class="section section-alt bg-peaks" id="posing-room">
     <div class="container split reverse">
       <div class="split-media" data-reveal="right">
-        <img src="assets/images/web/posing-room-mockup.jpg" alt="Rendering of the Apex Strength Club posing room with mirrored wall and gold Apex branding" loading="lazy">
+        <img src="assets/images/web/posing-room-mockup.webp" srcset="assets/images/web/posing-room-mockup-480.webp 480w, assets/images/web/posing-room-mockup-960.webp 960w, assets/images/web/posing-room-mockup.webp 1536w" sizes="(max-width: 1024px) 100vw, 556px" width="1536" height="1024" alt="Rendering of the Apex Strength Club posing room with mirrored wall and gold Apex branding" loading="lazy">
       </div>
       <div data-reveal="left">
         <span class="kicker">For Physique Athletes</span>
@@ -116,7 +117,7 @@
         </ul>
       </div>
       <div class="split-media" data-reveal="right">
-        <img src="assets/images/web/gym-interior-lobby.jpg" alt="Rendering of the Apex Strength Club lobby with retail and supplement shelving" loading="lazy">
+        <img src="assets/images/web/gym-interior-lobby.webp" srcset="assets/images/web/gym-interior-lobby-480.webp 480w, assets/images/web/gym-interior-lobby-960.webp 960w, assets/images/web/gym-interior-lobby.webp 1536w" sizes="(max-width: 1024px) 100vw, 556px" width="1536" height="1024" alt="Rendering of the Apex Strength Club lobby with retail and supplement shelving" loading="lazy">
       </div>
     </div>
   </section>
@@ -128,32 +129,32 @@
         <h2>Every space, previewed.</h2>
       </div>
       <div class="gallery-grid is-featured">
-        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/gym-interior-main.jpg" data-caption="Main strength floor" data-reveal="left">
-          <img src="assets/images/web/gym-interior-main.jpg" alt="Rendering of the Apex Strength Club main weight room with racks and the gold Apex wordmark" loading="lazy">
+        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/gym-interior-main.webp" data-caption="Main strength floor" data-reveal="left">
+          <img src="assets/images/web/gym-interior-main.webp" srcset="assets/images/web/gym-interior-main-480.webp 480w, assets/images/web/gym-interior-main-960.webp 960w, assets/images/web/gym-interior-main.webp 1536w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 620px, 779px" width="1536" height="1024" alt="Rendering of the Apex Strength Club main weight room with racks and the gold Apex wordmark" loading="lazy">
           <span class="gallery-caption">Main Strength Floor</span>
         </button>
-        <button type="button" class="gallery-item" data-lightbox="assets/images/web/gym-interior-main-2.jpg" data-caption="Free weight area" data-reveal="right" data-reveal-delay="1">
-          <img src="assets/images/web/gym-interior-main-2.jpg" alt="Rendering of the Apex Strength Club dumbbell and accessory training area" loading="lazy">
+        <button type="button" class="gallery-item" data-lightbox="assets/images/web/gym-interior-main-2.webp" data-caption="Free weight area" data-reveal="right" data-reveal-delay="1">
+          <img src="assets/images/web/gym-interior-main-2.webp" srcset="assets/images/web/gym-interior-main-2-480.webp 480w, assets/images/web/gym-interior-main-2-960.webp 960w, assets/images/web/gym-interior-main-2.webp 1536w" sizes="(max-width: 1024px) max(270px, 50vw), 381px" width="1536" height="1024" alt="Rendering of the Apex Strength Club dumbbell and accessory training area" loading="lazy">
           <span class="gallery-caption">Free Weight Area</span>
         </button>
-        <button type="button" class="gallery-item" data-lightbox="assets/images/web/gym-interior-lobby.jpg" data-caption="Lobby and front desk" data-reveal="right" data-reveal-delay="2">
-          <img src="assets/images/web/gym-interior-lobby.jpg" alt="Rendering of the Apex Strength Club lobby and front desk with gold signage" loading="lazy">
+        <button type="button" class="gallery-item" data-lightbox="assets/images/web/gym-interior-lobby.webp" data-caption="Lobby and front desk" data-reveal="right" data-reveal-delay="2">
+          <img src="assets/images/web/gym-interior-lobby.webp" srcset="assets/images/web/gym-interior-lobby-480.webp 480w, assets/images/web/gym-interior-lobby-960.webp 960w, assets/images/web/gym-interior-lobby.webp 1536w" sizes="(max-width: 1024px) max(270px, 50vw), 381px" width="1536" height="1024" alt="Rendering of the Apex Strength Club lobby and front desk with gold signage" loading="lazy">
           <span class="gallery-caption">Lobby</span>
         </button>
-        <button type="button" class="gallery-item" data-lightbox="assets/images/web/posing-room-mockup.jpg" data-caption="Posing room" data-reveal="left" data-reveal-delay="1">
-          <img src="assets/images/web/posing-room-mockup.jpg" alt="Rendering of the Apex Strength Club posing room with mirrored wall" loading="lazy">
+        <button type="button" class="gallery-item" data-lightbox="assets/images/web/posing-room-mockup.webp" data-caption="Posing room" data-reveal="left" data-reveal-delay="1">
+          <img src="assets/images/web/posing-room-mockup.webp" srcset="assets/images/web/posing-room-mockup-480.webp 480w, assets/images/web/posing-room-mockup-960.webp 960w, assets/images/web/posing-room-mockup.webp 1536w" sizes="(max-width: 1024px) max(270px, 50vw), 381px" width="1536" height="1024" alt="Rendering of the Apex Strength Club posing room with mirrored wall" loading="lazy">
           <span class="gallery-caption">Posing Room</span>
         </button>
-        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/lockeroom-mockup.jpg" data-caption="Locker rooms and showers" data-reveal="left" data-reveal-delay="2">
-          <img src="assets/images/web/lockeroom-mockup.jpg" alt="Rendering of the Apex Strength Club locker room and shower area with black tile and warm wood" loading="lazy">
+        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/lockeroom-mockup.webp" data-caption="Locker rooms and showers" data-reveal="left" data-reveal-delay="2">
+          <img src="assets/images/web/lockeroom-mockup.webp" srcset="assets/images/web/lockeroom-mockup-480.webp 480w, assets/images/web/lockeroom-mockup-960.webp 960w, assets/images/web/lockeroom-mockup.webp 1536w" sizes="(max-width: 1024px) max(270px, 50vw), 779px" width="1536" height="1024" alt="Rendering of the Apex Strength Club locker room and shower area with black tile and warm wood" loading="lazy">
           <span class="gallery-caption">Locker Rooms</span>
         </button>
-        <button type="button" class="gallery-item" data-lightbox="assets/images/web/bathroom-interior-image.jpg" data-caption="Restroom &amp; vanity" data-reveal="right" data-reveal-delay="3">
-          <img src="assets/images/web/bathroom-interior-image.jpg" alt="Rendering of the Apex Strength Club restroom and vanity area" loading="lazy">
+        <button type="button" class="gallery-item" data-lightbox="assets/images/web/bathroom-interior-image.webp" data-caption="Restroom &amp; vanity" data-reveal="right" data-reveal-delay="3">
+          <img src="assets/images/web/bathroom-interior-image.webp" srcset="assets/images/web/bathroom-interior-image-480.webp 480w, assets/images/web/bathroom-interior-image-960.webp 960w, assets/images/web/bathroom-interior-image.webp 1536w" sizes="(max-width: 1024px) max(270px, 50vw), 381px" width="1536" height="1024" alt="Rendering of the Apex Strength Club restroom and vanity area" loading="lazy">
           <span class="gallery-caption">Restroom</span>
         </button>
-        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/inside-gym-mockups.jpg" data-caption="Facility overview" data-reveal="up" data-reveal-delay="3">
-          <img src="assets/images/web/inside-gym-mockups.jpg" alt="Collage of Apex Strength Club interior renderings" style="object-position:center 10%;" loading="lazy">
+        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/inside-gym-mockups.webp" data-caption="Facility overview" data-reveal="up" data-reveal-delay="3">
+          <img src="assets/images/web/inside-gym-mockups.webp" srcset="assets/images/web/inside-gym-mockups-480.webp 480w, assets/images/web/inside-gym-mockups-960.webp 960w, assets/images/web/inside-gym-mockups.webp 1536w" sizes="(max-width: 1024px) max(270px, 50vw), 779px" width="1536" height="1024" alt="Collage of Apex Strength Club interior renderings" style="object-position:center 10%;" loading="lazy">
           <span class="gallery-caption">Facility Overview</span>
         </button>
       </div>
@@ -180,12 +181,12 @@
   <p class="lightbox-caption"></p>
 </div>
 
-<script src="assets/js/components.js?v=11"></script>
+<script src="assets/js/components.js?v=12"></script>
 <script>
   document.getElementById('nav-ph').innerHTML = NAV(document.body.dataset.page);
   document.getElementById('footer-ph').innerHTML = FOOTER;
   document.getElementById('sticky-cta-ph').innerHTML = MOBILE_STICKY_CTA;
 </script>
-<script src="assets/js/script.js?v=8"></script>
+<script src="assets/js/script.js?v=9"></script>
 </body>
 </html>

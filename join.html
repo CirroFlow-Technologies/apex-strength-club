@@ -20,10 +20,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=26">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-400-600-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/oswald-500-700-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css?v=27">
 
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -99,7 +98,7 @@
         <p style="margin-top:28px;">Another question? <a href="contact.html" class="text-gold">Get in touch</a>.</p>
       </div>
       <div class="split-media">
-        <img src="assets/images/web/gym-interior-main.jpg" alt="Rendering of the Apex Strength Club main strength floor with racks, free weights and the gold Apex sign" loading="lazy">
+        <img src="assets/images/web/gym-interior-main.webp" srcset="assets/images/web/gym-interior-main-480.webp 480w, assets/images/web/gym-interior-main-960.webp 960w, assets/images/web/gym-interior-main.webp 1536w" sizes="(max-width: 1024px) 100vw, 556px" width="1536" height="1024" alt="Rendering of the Apex Strength Club main strength floor with racks, free weights and the gold Apex sign" loading="lazy">
       </div>
     </div>
   </section>
@@ -115,11 +114,11 @@
 
 <div id="footer-ph"></div>
 
-<script src="assets/js/components.js?v=11"></script>
+<script src="assets/js/components.js?v=12"></script>
 <script>
   document.getElementById('nav-ph').innerHTML = NAV(document.body.dataset.page);
   document.getElementById('footer-ph').innerHTML = FOOTER;
 </script>
-<script src="assets/js/script.js?v=8"></script>
+<script src="assets/js/script.js?v=9"></script>
 </body>
 </html>
