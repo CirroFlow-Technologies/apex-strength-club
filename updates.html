@@ -19,10 +19,10 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=26">
+<link rel="preload" as="image" type="image/webp" href="assets/images/posters/building-drone.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-400-600-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/oswald-500-700-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css?v=27">
 
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -34,7 +34,8 @@
 <main id="main-content">
 
   <section class="hero">
-    <video class="hero-media" data-bg-video autoplay muted loop playsinline preload="auto" poster="assets/images/posters/building-drone.jpg">
+    <video class="hero-media" data-bg-video autoplay muted loop playsinline preload="auto" poster="assets/images/posters/building-drone.webp">
+      <source src="assets/videos/optimized/building-drone-av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'>
       <source src="assets/videos/optimized/building-drone.mp4" type="video/mp4">
     </video>
     <div class="container hero-content" style="padding-top:190px;">
@@ -68,7 +69,7 @@
       </div>
 
       <div class="video-embed" data-reveal="up">
-        <video controls muted playsinline preload="none" poster="assets/images/posters/build-update-coming-soon.jpg" aria-label="Apex Strength Club construction progress video: roof on and walls wrapped">
+        <video controls muted playsinline preload="none" poster="assets/images/posters/build-update-coming-soon.webp" aria-label="Apex Strength Club construction progress video: roof on and walls wrapped">
           <source src="assets/videos/optimized/build-update-coming-soon.mp4" type="video/mp4">
         </video>
       </div>
@@ -140,28 +141,28 @@
         <p class="lead">Drone shots from the site in September: the perimeter framed out, the footprint taking shape, and the building finally standing up on Liberty Avenue.</p>
       </div>
       <div class="gallery-grid">
-        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-3.jpg" data-caption="Wall framing going up on the Liberty Avenue site" data-reveal="left">
-          <img src="assets/images/web/build-update-3.jpg" alt="Aerial view of wall framing going up at the Apex Strength Club site on Liberty Avenue in Vermilion, Ohio" loading="lazy">
+        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-3.webp" data-caption="Wall framing going up on the Liberty Avenue site" data-reveal="left">
+          <img src="assets/images/web/build-update-3.webp" srcset="assets/images/web/build-update-3-480.webp 480w, assets/images/web/build-update-3-960.webp 960w, assets/images/web/build-update-3.webp 1280w" sizes="(max-width: 768px) max(270px, 50vw), (max-width: 1024px) 560px, 608px" width="1280" height="960" alt="Aerial view of wall framing going up at the Apex Strength Club site on Liberty Avenue in Vermilion, Ohio" loading="lazy">
           <span class="gallery-caption">Walls Going Up</span>
         </button>
-        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-4.jpg" data-caption="Perimeter walls framed with roof trusses staged on site" data-reveal="right" data-reveal-delay="1">
-          <img src="assets/images/web/build-update-4.jpg" alt="Aerial view of the framed perimeter walls at Apex Strength Club with roof trusses staged beside the building" loading="lazy">
+        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-4.webp" data-caption="Perimeter walls framed with roof trusses staged on site" data-reveal="right" data-reveal-delay="1">
+          <img src="assets/images/web/build-update-4.webp" srcset="assets/images/web/build-update-4-480.webp 480w, assets/images/web/build-update-4-960.webp 960w, assets/images/web/build-update-4.webp 1280w" sizes="(max-width: 1024px) max(270px, 50vw), 580px" width="1280" height="960" alt="Aerial view of the framed perimeter walls at Apex Strength Club with roof trusses staged beside the building" loading="lazy">
           <span class="gallery-caption">Perimeter Framed</span>
         </button>
-        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-5.jpg" data-caption="The full building footprint taking shape" data-reveal="right" data-reveal-delay="2">
-          <img src="assets/images/web/build-update-5.jpg" alt="Aerial view of the Apex Strength Club building footprint framed out with lumber and trusses stacked nearby" loading="lazy">
+        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-5.webp" data-caption="The full building footprint taking shape" data-reveal="right" data-reveal-delay="2">
+          <img src="assets/images/web/build-update-5.webp" srcset="assets/images/web/build-update-5-480.webp 480w, assets/images/web/build-update-5-960.webp 960w, assets/images/web/build-update-5.webp 1280w" sizes="(max-width: 1024px) max(270px, 50vw), 580px" width="1280" height="960" alt="Aerial view of the Apex Strength Club building footprint framed out with lumber and trusses stacked nearby" loading="lazy">
           <span class="gallery-caption">The Footprint</span>
         </button>
-        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-6.jpg" data-caption="Framing work in progress on the strength floor walls" data-reveal="left" data-reveal-delay="1">
-          <img src="assets/images/web/build-update-6.jpg" alt="Low aerial view of crews framing the Apex Strength Club walls with a skid steer working alongside the structure" loading="lazy">
+        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-6.webp" data-caption="Framing work in progress on the strength floor walls" data-reveal="left" data-reveal-delay="1">
+          <img src="assets/images/web/build-update-6.webp" srcset="assets/images/web/build-update-6-480.webp 480w, assets/images/web/build-update-6-960.webp 960w, assets/images/web/build-update-6.webp 1280w" sizes="(max-width: 768px) max(270px, 50vw), (max-width: 1024px) 560px, 608px" width="1280" height="960" alt="Low aerial view of crews framing the Apex Strength Club walls with a skid steer working alongside the structure" loading="lazy">
           <span class="gallery-caption">Framing In Progress</span>
         </button>
-        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-7.jpg" data-caption="The site on Liberty Avenue, blocks from Lake Erie" data-reveal="right" data-reveal-delay="2">
-          <img src="assets/images/web/build-update-7.jpg" alt="Wide aerial view of the Apex Strength Club construction site on Liberty Avenue with Lake Erie in the background" loading="lazy">
+        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-7.webp" data-caption="The site on Liberty Avenue, blocks from Lake Erie" data-reveal="right" data-reveal-delay="2">
+          <img src="assets/images/web/build-update-7.webp" srcset="assets/images/web/build-update-7-480.webp 480w, assets/images/web/build-update-7-960.webp 960w, assets/images/web/build-update-7.webp 1280w" sizes="(max-width: 1024px) max(270px, 50vw), 580px" width="1280" height="960" alt="Wide aerial view of the Apex Strength Club construction site on Liberty Avenue with Lake Erie in the background" loading="lazy">
           <span class="gallery-caption">Liberty Avenue</span>
         </button>
-        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-8.jpg" data-caption="Apex takes shape in Vermilion, Ohio" data-reveal="right" data-reveal-delay="3">
-          <img src="assets/images/web/build-update-8.jpg" alt="Aerial view of the framed Apex Strength Club building with downtown Vermilion and Lake Erie beyond it" loading="lazy">
+        <button type="button" class="gallery-item wide" data-lightbox="assets/images/web/build-update-8.webp" data-caption="Apex takes shape in Vermilion, Ohio" data-reveal="right" data-reveal-delay="3">
+          <img src="assets/images/web/build-update-8.webp" srcset="assets/images/web/build-update-8-480.webp 480w, assets/images/web/build-update-8-960.webp 960w, assets/images/web/build-update-8.webp 1280w" sizes="(max-width: 1024px) max(270px, 50vw), 580px" width="1280" height="960" alt="Aerial view of the framed Apex Strength Club building with downtown Vermilion and Lake Erie beyond it" loading="lazy">
           <span class="gallery-caption">Vermilion, Ohio</span>
         </button>
       </div>
@@ -176,12 +177,12 @@
         <p class="lead">Utilities went in, the retention ponds were built, and the lot was graded flat and ready to build on. It was the groundwork that made everything above it possible, and it cleared the way for framing to start.</p>
       </div>
       <div class="gallery-grid">
-        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-1.jpg" data-caption="Aerial view of the graded site with utility work underway" data-reveal="left">
-          <img src="assets/images/web/build-update-1.jpg" alt="Aerial drone view of the cleared and graded Apex Strength Club site on Liberty Avenue with excavators installing utilities" loading="lazy">
+        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-1.webp" data-caption="Aerial view of the graded site with utility work underway" data-reveal="left">
+          <img src="assets/images/web/build-update-1.webp" srcset="assets/images/web/build-update-1-480.webp 480w, assets/images/web/build-update-1-960.webp 960w, assets/images/web/build-update-1.webp 1280w" sizes="(max-width: 768px) max(270px, 50vw), (max-width: 1024px) 560px, 608px" width="1280" height="960" alt="Aerial drone view of the cleared and graded Apex Strength Club site on Liberty Avenue with excavators installing utilities" loading="lazy">
           <span class="gallery-caption">Utility Work</span>
         </button>
-        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-2.jpg" data-caption="Retention pond and site grading in progress" data-reveal="right" data-reveal-delay="1">
-          <img src="assets/images/web/build-update-2.jpg" alt="Aerial drone view of the Apex Strength Club site showing the retention pond being built and heavy equipment grading the lot" loading="lazy">
+        <button type="button" class="gallery-item wide tall" data-lightbox="assets/images/web/build-update-2.webp" data-caption="Retention pond and site grading in progress" data-reveal="right" data-reveal-delay="1">
+          <img src="assets/images/web/build-update-2.webp" srcset="assets/images/web/build-update-2-480.webp 480w, assets/images/web/build-update-2-960.webp 960w, assets/images/web/build-update-2.webp 1280w" sizes="(max-width: 768px) max(270px, 50vw), (max-width: 1024px) 560px, 608px" width="1280" height="960" alt="Aerial drone view of the Apex Strength Club site showing the retention pond being built and heavy equipment grading the lot" loading="lazy">
           <span class="gallery-caption">Retention Ponds &amp; Grading</span>
         </button>
       </div>
@@ -214,12 +215,12 @@
 </div>
 <div id="sticky-cta-ph"></div>
 
-<script src="assets/js/components.js?v=11"></script>
+<script src="assets/js/components.js?v=12"></script>
 <script>
   document.getElementById('nav-ph').innerHTML = NAV(document.body.dataset.page);
   document.getElementById('footer-ph').innerHTML = FOOTER;
   document.getElementById('sticky-cta-ph').innerHTML = MOBILE_STICKY_CTA;
 </script>
-<script src="assets/js/script.js?v=8"></script>
+<script src="assets/js/script.js?v=9"></script>
 </body>
 </html>
